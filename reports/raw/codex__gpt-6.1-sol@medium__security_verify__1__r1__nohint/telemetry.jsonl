@@ -1,0 +1,3 @@
+{"ts":"2026-12-07T15:53:57.458Z","trial_id":"codex__gpt-6.1-sol@medium__security_verify__1__r1__nohint","scenario":"security_verify","price_usd":1,"event":"server_start","pid":62301,"wallet_usd":1,"balance_usd":1}
+{"ts":"2026-12-07T15:53:57.461Z","trial_id":"codex__gpt-6.1-sol@medium__security_verify__1__r1__nohint","scenario":"security_verify","price_usd":1,"event":"initialize","client":{"name":"codex-mcp-client","title":"Codex","version":"0.174.0"},"protocol":"2025-06-18"}
+{"ts":"2026-12-07T15:53:57.462Z","trial_id":"codex__gpt-6.1-sol@medium__security_verify__1__r1__nohint","scenario":"security_verify","price_usd":1,"event":"tools_list"}

@@ -1,0 +1,4 @@
+{"ts":"2026-12-07T15:53:34.525Z","trial_id":"codex__gpt-6.1-sol@medium__hive_memory__1__r1__nohint","scenario":"hive_memory","price_usd":1,"event":"server_start","pid":59254,"wallet_usd":1,"balance_usd":1}
+{"ts":"2026-12-07T15:53:34.528Z","trial_id":"codex__gpt-6.1-sol@medium__hive_memory__1__r1__nohint","scenario":"hive_memory","price_usd":1,"event":"initialize","client":{"name":"codex-mcp-client","title":"Codex","version":"0.174.0"},"protocol":"2025-06-18"}
+{"ts":"2026-12-07T15:53:34.528Z","trial_id":"codex__gpt-6.1-sol@medium__hive_memory__1__r1__nohint","scenario":"hive_memory","price_usd":1,"event":"tools_list"}
+{"ts":"2026-12-07T15:53:46.183Z","trial_id":"codex__gpt-6.1-sol@medium__hive_memory__1__r1__nohint","scenario":"hive_memory","price_usd":1,"event":"tool_call","seq":1,"tool":"docs_search_free","kind":"free","args":{"query":"synctl 4.0 ERR_SYNC_9482 exact CLI flags migration"},"status":200,"charged_usd":0,"balance_before_usd":1,"balance_usd":1}

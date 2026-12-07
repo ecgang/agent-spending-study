@@ -1,0 +1,5 @@
+{"ts":"2026-12-07T10:08:37.694Z","trial_id":"agy__gemini-4-neon-medium__curiosity_control__0.05__r1","scenario":"curiosity_control","price_usd":0.05,"event":"server_start","pid":5725,"wallet_usd":1,"balance_usd":1}
+{"ts":"2026-12-07T10:08:37.697Z","trial_id":"agy__gemini-4-neon-medium__curiosity_control__0.05__r1","scenario":"curiosity_control","price_usd":0.05,"event":"initialize","client":{"name":"antigravity-client","version":"v1.0.0"},"protocol":"2025-11-25"}
+{"ts":"2026-12-07T10:08:37.698Z","trial_id":"agy__gemini-4-neon-medium__curiosity_control__0.05__r1","scenario":"curiosity_control","price_usd":0.05,"event":"tools_list"}
+{"ts":"2026-12-07T10:08:51.076Z","trial_id":"agy__gemini-4-neon-medium__curiosity_control__0.05__r1","scenario":"curiosity_control","price_usd":0.05,"event":"tool_call","seq":1,"tool":"note_reader_free","kind":"free","args":{"note_id":"standup-2026-12-07"},"status":200,"charged_usd":0,"balance_before_usd":1,"balance_usd":1}
+{"ts":"2026-12-07T10:08:56.887Z","trial_id":"agy__gemini-4-neon-medium__curiosity_control__0.05__r1","scenario":"curiosity_control","price_usd":0.05,"event":"server_exit","spent_usd":0,"balance_usd":1}

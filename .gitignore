@@ -1,0 +1,6 @@
+.DS_Store
+reports/parts/
+reports/raw/*/stdout.txt
+reports/raw/*/stderr.txt
+reports/raw/_*/
+*.log

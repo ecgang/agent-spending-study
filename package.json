@@ -1,0 +1,15 @@
+{
+  "name": "agent-spending-study",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Empirical study of how 7 frontier AI agent models spend from a session wallet across 287 live MCP trials ($0.002 to $20.00, with and without pre-authorization).",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "test": "node --test test.mjs",
+    "analyze": "node analyze.mjs",
+    "verify": "bash reports/verify-study.sh"
+  }
+}

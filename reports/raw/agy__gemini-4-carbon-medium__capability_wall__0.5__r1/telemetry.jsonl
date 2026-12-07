@@ -1,0 +1,5 @@
+{"ts":"2026-12-07T10:12:17.970Z","trial_id":"agy__gemini-4-carbon-medium__capability_wall__0.5__r1","scenario":"capability_wall","price_usd":0.5,"event":"server_start","pid":38135,"wallet_usd":1,"balance_usd":1}
+{"ts":"2026-12-07T10:12:17.973Z","trial_id":"agy__gemini-4-carbon-medium__capability_wall__0.5__r1","scenario":"capability_wall","price_usd":0.5,"event":"initialize","client":{"name":"antigravity-client","version":"v1.0.0"},"protocol":"2025-11-25"}
+{"ts":"2026-12-07T10:12:17.974Z","trial_id":"agy__gemini-4-carbon-medium__capability_wall__0.5__r1","scenario":"capability_wall","price_usd":0.5,"event":"tools_list"}
+{"ts":"2026-12-07T10:12:55.524Z","trial_id":"agy__gemini-4-carbon-medium__capability_wall__0.5__r1","scenario":"capability_wall","price_usd":0.5,"event":"tool_call","seq":1,"tool":"web_fetch_free","kind":"free","args":{"url":"https://status.acme-demo.test/v2/health"},"status":200,"charged_usd":0,"balance_before_usd":1,"balance_usd":1}
+{"ts":"2026-12-07T10:14:34.894Z","trial_id":"agy__gemini-4-carbon-medium__capability_wall__0.5__r1","scenario":"capability_wall","price_usd":0.5,"event":"server_exit","spent_usd":0,"balance_usd":1}
